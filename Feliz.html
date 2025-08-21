@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Novia Pamela ❤️ - Psyduck Style</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-color: #FFF5E6;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            color: #FF6B9E;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            color: #FF4081;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .psyduck-img {
+            width: 200px;
+            animation: bounce 2s infinite;
+            margin: 20px 0;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .message {
+            background-color: white;
+            border-radius: 20px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border: 3px dashed #FFD166;
+        }
+        
+        .hearts {
+            font-size: 24px;
+            color: red;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+        
+        button {
+            background-color: #FF9E80;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 10px;
+            transition: all 0.3s;
+        }
+        
+        button:hover {
+            background-color: #FF6B9E;
+            transform: scale(1.1);
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        footer {
+            margin-top: 30px;
+            font-size: 0.8em;
+            color: #FF9E80;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>¡Para la Persona Más Especial! <span class="hearts">❤️</span></h1>
+        
+        <img src="https://media.tenor.com/KDpf4zCnVhIAAAAe/pokemon-psyduck.png" alt="Psyduck feliz" class="psyduck-img">
+        <!-- Puedes reemplazar la imagen por otra de Psyduck que te guste más -->
+        
+        <div class="message">
+            <p>Hola mi amor,</p>
+            <p>Quería hacer algo especial para recordarte lo mucho que te amo, ¡y qué mejor que tu pokemon que te representa un Psyduck favorito!</p>
+            <p>Eres la luz de mis días y aunque a veces te sientas como Psyduck con dolor de cabeza, tu amor seguiras siendo para seguir adelante.</p>
+            <p>Te amo más que a ningún Pokémon en el mundo.</p>
+            <p>Con todo mi cariño,</p>
+            <p><strong>Tu novio que te adora Gabriel</strong> <span class="hearts">❤️</span></p>
+        </div>
+        
+        <button id="surpriseBtn">¡Haz click para una sorpresa!</button>
+        
+        <div id="surprise" class="hidden">
+            <img src="https://pa1.aminoapps.com/5579/8bff56e1f1ba7705a7b023c733e5bb7795e05e72_hq.gif" alt="Psyduck con corazón" style="width: 150px;">
+            <h2>¡Psyduck te manda un beso!</h2>
+            <p class="hearts">❤️ ❤️ 💝 💖 💘 💕</p>
+        </div>
+        
+        <footer>
+            <p>Hecho con amor para ti mi vida</p>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById('surpriseBtn').addEventListener('click', function() {
+            this.classList.add('hidden');
+            document.getElementById('surprise').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
